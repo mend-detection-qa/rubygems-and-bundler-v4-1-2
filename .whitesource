@@ -1,0 +1,9 @@
+{
+  "scanSettings": {
+    "configMode": "AUTO",
+    "versioning": {
+      "bundler": "4.1.2",
+      "ruby": "3.3.5"
+    }
+  }
+}
