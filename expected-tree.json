@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.2",
+  "pm": "bundler",
+  "pm_version_tested": "4.1.2",
+  "pm_version_under_test": "4.1.2",
+  "source_file": "Gemfile.lock",
+  "generated_at": "2026-12-09T06:01:49Z",
+  "root": {
+    "name": "checksum-signing-probe",
+    "version": "0.1.0",
+    "dependencies": [
+      "json",
+      "minitest",
+      "rake",
+      "rexml",
+      "rspec-core"
+    ]
+  },
+  "packages": {
+    "drb": {
+      "version": "2.3.0",
+      "source": "registry",
+      "source_detail": {
+        "source": "https://rubygems.org/"
+      },
+      "group": "test",
+      "dependencies": [],
+      "hashes": [
+        "sha256=f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118"
+      ]
+    },
+    "json": {
+      "version": "3.2.0",
+      "source": "registry",
+      "source_detail": {
+        "source": "https://rubygems.org/"
+      },
+      "group": "default",
+      "dependencies": [],
+      "hashes": [
+        "sha256=4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87"
+      ]
+    },
+    "minitest": {
+      "version": "6.1.0",
+      "source": "registry",
+      "source_detail": {
+        "source": "https://rubygems.org/"
+      },
+      "group": "test",
+      "dependencies": [
+        "drb",
+        "prism"
+      ],
+      "hashes": [
+        "sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e"
+      ]
+    },
+    "prism": {
+      "version": "2.2.0",
+      "source": "registry",
+      "source_detail": {
+        "source": "https://rubygems.org/"
+      },
+      "group": "test",
+      "dependencies": [],
+      "hashes": [
+        "sha256=34e8bfae4d247e14d24e21b3db8486745d3e6683582d5103ceff6372f674d1c1"
+      ]
+    },
+    "rake": {
+      "version": "13.4.2",
+      "source": "registry",
+      "source_detail": {
+        "source": "https://rubygems.org/"
+      },
+      "group": "default",
+      "dependencies": [],
+      "hashes": [
+        "sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701"
+      ]
+    },
+    "rexml": {
+      "version": "3.4.6",
+      "source": "registry",
+      "source_detail": {
+        "source": "https://rubygems.org/"
+      },
+      "group": "default",
+      "dependencies": [],
+      "hashes": [
+        "sha256=258473526af7df4e357fab235c778de0eec86c8914ca6e3ea494a72295c48a10"
+      ]
+    },
+    "rspec-core": {
+      "version": "3.13.7",
+      "source": "registry",
+      "source_detail": {
+        "source": "https://rubygems.org/"
+      },
+      "group": "test",
+      "dependencies": [
+        "rspec-support"
+      ],
+      "hashes": [
+        "sha256=c64ff16d9788119805cbc6a3f4b6d87cc22417c2d25976a3330de136896b5469"
+      ]
+    },
+    "rspec-support": {
+      "version": "3.13.8",
+      "source": "registry",
+      "source_detail": {
+        "source": "https://rubygems.org/"
+      },
+      "group": "test",
+      "dependencies": [],
+      "hashes": [
+        "sha256=e4160030309b7e3e9d9863dfe720a35dfcc577162f5402cd68fc8c5258a0ffd6"
+      ]
+    }
+  },
+  "project_metadata": {
+    "groups": [
+      "default",
+      "test"
+    ]
+  },
+  "warnings": [
+    "Probe B of version-pm-bundler-checksums-mldsa-4.1 pair. Sibling Probe A (Bundler 2.5.x / RubyGems 3.5.x, no ML-DSA-65 signatures) has not been generated in this run.",
+    "Bundler 4.1.2 is a forward-looking target version tied to RubyGems 4.1.2, which introduces ML-DSA-65 as DEFAULT_KEY_ALGORITHM and compact-index checksum verification. If UA cannot parse ML-DSA-65 signatures in compact-index payloads, the dependency tree may be incomplete.",
+    "The CHECKSUMS section sha256 digests were sourced from the rubygems.org v1 API at generation time. Cross-check against the compact index (index.rubygems.org/info/<gem>) before treating them as authoritative for a Bundler 4.x UA run."
+  ]
+}
